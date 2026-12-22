@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evalforensics"
+version = "0.1.0"
+description = "Audit LLM evaluations and preference datasets for statistical and measurement flaws before trusting a leaderboard number."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rehan Waris" }]
+keywords = ["llm-evaluation", "rlhf", "statistics", "llm-as-judge", "benchmark", "contamination"]
+dependencies = []
+
+[project.scripts]
+evalforensics = "evalforensics.cli:main"
+
+[project.urls]
+Repository = "https://github.com/re4an/evalforensics"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use EvalForensics in your research, please cite it as below."
+title: "EvalForensics: audit LLM evaluations before trusting a score"
+version: 0.1.0
+date-released: 2026-12-22
+authors:
+  - family-names: Waris
+    given-names: Rehan
+repository-code: "https://github.com/re4an/evalforensics"
+license: MIT
